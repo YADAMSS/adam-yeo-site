@@ -31,6 +31,7 @@ header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper
 .logo span{color:var(--accent)}
 nav{display:flex;gap:17px;align-items:center}
 nav a{text-decoration:none;font-size:14.5px;white-space:nowrap;font-weight:500;color:var(--muted)}
+.logo{white-space:nowrap}@media(max-width:1320px){nav{gap:13px}nav a{font-size:13.5px}}
 nav a:hover{color:var(--ink)}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:13px;font-weight:600}
 .lang a,.lang b{padding:5px 11px;text-decoration:none}
@@ -215,7 +216,7 @@ footer .theme{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 30%
 <body>
 <header><div class="wrap bar">
   <a class="logo" href="/fr/"><img src="/img/logo.png" alt="" width="30" height="30">Adam Yeo<span>.</span></a>
-  <nav id="nav"><a href="#top">Accueil</a><a href="#about">À propos</a><a href="/fr/caracteres/">Typographie</a><a href="#research">Recherche</a><a href="#exhibitions">Expositions & conférences</a><a href="#writing">Écrits</a><a href="#blog">Blog</a><a href="/fr/boutique/">Boutique</a><a href="#contact">Contact</a></nav>
+  <nav id="nav"><a href="#top">Accueil</a><a href="#about">À propos</a><a href="/fr/caracteres/">Typographie</a><a href="#research">Recherche</a><a href="#teaching">Enseignement</a><a href="#exhibitions">Expositions & conférences</a><a href="#writing">Écrits</a><a href="#blog">Blog</a><a href="/fr/boutique/">Boutique</a><a href="#contact">Contact</a></nav>
   <div style="display:flex;gap:10px;align-items:center">
     <div class="lang"><b>FR</b><a href="/" hreflang="en">EN</a></div>
     <button class="menu" aria-controls="nav" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">Menu</button>
@@ -267,8 +268,25 @@ footer .theme{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 30%
   </div>
 </div></section>
 
+<section class="s" id="teaching"><div class="wrap">
+  <div class="sh"><i>05</i><h2>Enseignement</h2></div>
+  <div class="two">
+    <div class="prose">
+      <p>J'enseigne le design graphique, la typographie et la création visuelle à l'Université de Bondoukou, où je dirige le parcours Arts, Design et Multimédia (ADM). Pour moi, transmettre fait partie du travail : former une génération de designers ivoiriens capables de créer avec leurs propres écritures, leurs propres signes et les outils d'aujourd'hui.</p>
+      <h3 style="margin-top:28px">Responsabilités</h3>
+      <ul class="list"><li><span>2024 –</span><div>Chef de parcours Arts, Design et Multimédia, UFR SAICC, Université de Bondoukou</div></li><li><span>2024 –</span><div>Encadrement des mini-mémoires de Licence 3</div></li></ul>
+      <h3 style="margin-top:28px">Hors de l'université</h3>
+      <ul class="list"><li class="b"><span>•</span><div>Centre ACDI Bondoukou — ateliers de peinture, de céramique, d'infographie et d'IA pour enfants, jeunes et adultes</div></li><li class="b"><span>•</span><div>Workshops de typographie et de création de caractères (ANRT, Stanford, Institut français)</div></li></ul>
+      <div class="btns" style="margin-top:26px"><a class="btn" href="#contact">M'inviter pour un cours, un workshop ou une conférence</a></div>
+    </div>
+    <div><h3>Cours enseignés</h3>
+      <ul class="list"><li class="b"><span>•</span><div>Typographie appliquée et mise en page, avec un atelier de création de caractères (Licence 2)</div></li><li class="b"><span>•</span><div>Méthodologie de projet et design thinking (Licence 3)</div></li><li class="b"><span>•</span><div>Culture du design et veille sectorielle (Licence 3)</div></li><li class="b"><span>•</span><div>Sociologie de l'art et du design en Côte d'Ivoire (Licence 3)</div></li><li class="b"><span>•</span><div>Histoire de l'infographie et veille artistique (Licence 2)</div></li><li class="b"><span>•</span><div>Techniques graphiques et initiation à l'illustration (Licence 1)</div></li><li class="b"><span>•</span><div>Intelligence artificielle appliquée à la création visuelle (Licence 1)</div></li><li class="b"><span>•</span><div>Dessin d'observation (Licence 1)</div></li><li class="b"><span>•</span><div>Interventions en Architecture d'intérieur</div></li></ul>
+    </div>
+  </div>
+</div></section>
+
 <section class="s" id="exhibitions"><div class="wrap">
-  <div class="sh"><i>05</i><h2>Expositions & conférences</h2></div>
+  <div class="sh"><i>06</i><h2>Expositions & conférences</h2></div>
   <div class="two">
     <ul class="list"><li><span>2026</span><div>Séminaire — « L'écriture comme image : écritures bété et chinoise », Université de Cambridge</div></li><li><span>2025</span><div>Conférencier principal — « L'avenir de l'écriture bété : vers l'inclusion numérique », FACE/INTERFACE, Université Stanford</div></li><li><span>2025</span><div>Exposition et conférence — « Écriture bété : héritage et avenir à l'ère numérique », Institut français de Côte d'Ivoire, Abidjan</div></li><li><span>2025</span><div>World Endangered Writing Day — typographie et préservation des écritures minoritaires (en ligne)</div></li><li><span>2025</span><div>Conférence internationale sur la critique d'art en Afrique, Université de Bondoukou</div></li><li><span>2024</span><div>DeScripto-LARSH, Université polytechnique Hauts-de-France</div></li><li><span>2023</span><div>Inscript Collective · Hello Departures · OCAD University et ANRT · Castel Coucou, Nancy</div></li><li><span>2021</span><div>ATypI All Over — « L'écriture bété (Côte d'Ivoire) en typographie »</div></li><li><span>2021</span><div>Exposition « The Way of Characters », Musée d'art de l'Université des Arts de Nanjing</div></li></ul>
     <div><h3>Jurys et distinctions</h3><ul class="list"><li class="b"><span>•</span><div>Jury, Connect &amp; Create (arts visuels) — UE, Goethe-Institut, Expertise France, Institut français (2026–2028)</div></li><li class="b"><span>•</span><div>Juge, Student Traveling Typography Exhibition « Glyphs of Belonging », Sharjah (2026)</div></li><li class="b"><span>•</span><div>Évaluateur, conférence ATypI 2026 (Stanford et Sharjah)</div></li><li class="b"><span>•</span><div>3ᵉ prix d'excellence de thèse, Université des Arts de Nanjing (2021)</div></li><li class="b"><span>•</span><div>Invité à la World Bank Group Youth Conference, Washington D.C. (2019)</div></li><li class="b"><span>•</span><div>Prix du concours international de livres illustrés « Little Hakka », Chine (2018)</div></li></ul></div>
@@ -277,12 +295,12 @@ footer .theme{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 30%
 </div></section>
 
 <section class="s" id="writing"><div class="wrap">
-  <div class="sh"><i>06</i><h2>Écrits</h2></div>
+  <div class="sh"><i>07</i><h2>Écrits</h2></div>
   <ul class="pubs" style="margin-top:0"><li>Yeo, A. (2026). <em>Adam Yeo: Bété Typeface</em>. Sming Sming Books / SILICON, Stanford University.</li><li>Yeo, A., Anderson, D., MacLean, J. &amp; Patel, N. (2023). <em>Bété (Ivorian alphabet) working document</em>. Unicode Technical Committee, L2/23-279.</li><li>Yeo, A. &amp; Cao, F. (2021). “A Creative Research Process for a Modern African Graphic Design Identity: The Case of Ivory Coast.” <em>Art and Design Review</em>, 9, 210–231.</li><li>Yeo, A. &amp; Cao, F. (2021). “Study on the Application of the Bété Script in Modern Graphic Design.” <em>Art and Design Review</em>, 9, 156–179.</li></ul>
 </div></section>
 
 <section class="s" id="blog"><div class="wrap">
-  <div class="sh"><i>07</i><h2>Blog</h2></div>
+  <div class="sh"><i>08</i><h2>Blog</h2></div>
   <p class="intro-b">Notes sur la typographie, les écritures africaines, le design et l'enseignement.</p>
   <div class="posts"><a class="post" href="/fr/blog/une-ecriture-qu-on-ne-peut-pas-taper/"><img src="/img/work/bete-signs.jpg" alt="" loading="lazy"><small>25 octobre 2026 · Typographie · Écriture bété</small><h4>Une écriture qu'on ne peut pas taper est une écriture en danger</h4><p>Pourquoi je passe des années à dessiner les signes du syllabaire bété, et ce qu'il faut pour qu'une écriture africaine vive sur les téléphones et les ordinateurs.</p><span>Lire l'article →</span></a><a class="post" href="/fr/blog/projet-inclusion-numerique-bete/"><img src="/img/blog/sei-cover.jpg" alt="" loading="lazy"><small>6 juin 2025 · Écriture bété · Inclusion numérique</small><h4>Préserver le patrimoine à l'ère numérique : le projet d'inclusion numérique de l'écriture bété</h4><p>Une police, un clavier, une exposition, des visites scolaires et une conférence à Abidjan : ce qu'une année comme chercheur de la SEI m'a appris sur l'entrée de l'écriture bété dans le quotidien numérique.</p><span>Lire l'article →</span></a></div>
 </div></section>

@@ -31,6 +31,7 @@ header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper
 .logo span{color:var(--accent)}
 nav{display:flex;gap:17px;align-items:center}
 nav a{text-decoration:none;font-size:14.5px;white-space:nowrap;font-weight:500;color:var(--muted)}
+.logo{white-space:nowrap}@media(max-width:1320px){nav{gap:13px}nav a{font-size:13.5px}}
 nav a:hover{color:var(--ink)}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:13px;font-weight:600}
 .lang a,.lang b{padding:5px 11px;text-decoration:none}
@@ -215,7 +216,7 @@ footer .theme{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 30%
 <body>
 <header><div class="wrap bar">
   <a class="logo" href="/"><img src="/img/logo.png" alt="" width="30" height="30">Adam Yeo<span>.</span></a>
-  <nav id="nav"><a href="/#top">Home</a><a href="/#about">About</a><a href="/typefaces/">Type Design</a><a href="/#research">Research</a><a href="/#exhibitions">Exhibitions & Talks</a><a href="/#writing">Writing</a><a href="/#blog">Blog</a><a href="/shop/">Shop</a><a href="/#contact">Contact</a></nav>
+  <nav id="nav"><a href="/#top">Home</a><a href="/#about">About</a><a href="/typefaces/">Type Design</a><a href="/#research">Research</a><a href="/#teaching">Teaching</a><a href="/#exhibitions">Exhibitions & Talks</a><a href="/#writing">Writing</a><a href="/#blog">Blog</a><a href="/shop/">Shop</a><a href="/#contact">Contact</a></nav>
   <div style="display:flex;gap:10px;align-items:center">
     <div class="lang"><b>EN</b><a href="/fr/conditions-de-vente/" hreflang="fr">FR</a></div>
     <button class="menu" aria-controls="nav" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">Menu</button>
