@@ -343,7 +343,7 @@ function send(){
     .then(function(r){return r.json()}).then(function(j){go(j&&j.ok?j.order:'')}).catch(function(){go('')});
 }
 document.querySelectorAll('.prod .add').forEach(function(b){b.onclick=function(){
-  var c=b.closest('.prod'), o=[].map.call(c.querySelectorAll('select'),function(x){return x.value}).join(' · ');
+  var c=b.closest('.prod'), o=[].map.call(c.querySelectorAll('select'),function(x){return x.options[x.selectedIndex].text}).join(' · ');
   var id=c.dataset.id+'|'+o, f=cart.find(function(x){return x.id===id});
   if(f)f.q++; else cart.push({id:id,n:c.dataset.name,o:o,p:+c.dataset.price||0,q:1});
   save(); render(); b.textContent=T.added; setTimeout(function(){b.textContent=T.add},1400);
