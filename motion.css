@@ -1,0 +1,32 @@
+/* ===== Motion layer ===== */
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes mqr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes heroUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;background:var(--paper2,transparent)}
+.marquee .row{display:flex;width:max-content;animation:mq 60s linear infinite}
+.marquee .row.rev{animation:mqr 70s linear infinite;margin-top:14px}
+.marquee .glyphs{height:64px;width:1457px;flex:none;background:var(--accent);-webkit-mask:url(/img/bete-glyph-strip.png) left center/auto 64px repeat-x;mask:url(/img/bete-glyph-strip.png) left center/auto 64px repeat-x}
+.marquee .words{flex:none;white-space:nowrap;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(26px,3.4vw,44px);color:var(--ink);opacity:.9;padding-right:.6em}
+.marquee .words i{font-style:normal;color:var(--accent);padding:0 .45em}
+.marquee:hover .row{animation-play-state:paused}
+/* reveal on scroll */
+html.mo .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+html.mo .rv.in{opacity:1;transform:none}
+html.mo .hero .wrap>*>*{animation:heroUp .9s cubic-bezier(.2,.7,.2,1) both}
+html.mo .hero .wrap>*>*:nth-child(2){animation-delay:.08s}html.mo .hero .wrap>*>*:nth-child(3){animation-delay:.16s}html.mo .hero .wrap>*>*:nth-child(4){animation-delay:.24s}html.mo .hero .wrap>*>*:nth-child(5){animation-delay:.32s}
+/* hover */
+.card,.prod,.post,.tphotos figure,.facts>div{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card img,.prod img,.tphotos img,.thumb img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+html.mo .card:hover,html.mo .prod:hover,html.mo .post:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.10)}
+html.mo .card:hover img,html.mo .prod:hover img,html.mo .tphotos figure:hover img{transform:scale(1.04)}
+.tphotos figure,.thumb{overflow:hidden;border-radius:14px}
+html.mo .facts>div:hover{transform:translateY(-3px)}
+html.mo .sv{transition:background .3s,transform .3s}html.mo .sv:hover{transform:translateX(6px)}
+nav a{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;transition:background-size .3s,color .2s;padding-bottom:2px}
+nav a:hover{background-size:100% 1px}
+.btn{transition:transform .2s,box-shadow .2s,background .2s,color .2s}html.mo .btn:hover{transform:translateY(-2px)}
+/* motion toggle */
+.motion{background:none;border:1px solid currentColor;border-radius:99px;color:inherit;font:inherit;font-size:13px;padding:6px 12px;cursor:pointer;opacity:.8;margin-left:8px}
+.motion:hover{opacity:1}
+html:not(.mo) .marquee .row{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){html:not(.mo-forced) .marquee .row{animation:none}}
