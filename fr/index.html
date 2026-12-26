@@ -52,10 +52,10 @@ h1{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(60px,9vw
 .portrait img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:220px 220px 18px 18px;display:block}
 .portrait::before{content:"";position:absolute;width:42%;aspect-ratio:1;border-radius:50%;background:var(--accent2);right:-10%;top:-5%;z-index:-1}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:8px}
-.facts div{padding:22px 18px;border-right:1px solid var(--line)}
-.facts div:last-child{border-right:0}
+.facts a{padding:22px 18px;border-right:1px solid var(--line)}
+.facts a:last-child{border-right:0}
 .facts b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:24px;line-height:1.1}
-.facts span{font-size:14px;color:var(--muted)}
+.facts a>span{font-size:14px;color:var(--muted)}.facts a{position:relative;text-decoration:none;transition:background .25s}.facts a::after{content:"↗";position:absolute;top:18px;right:16px;font-size:15px;color:var(--accent);transition:transform .25s}.facts a:hover,.facts a:focus-visible{background:color-mix(in srgb,var(--accent) 9%,transparent)}.facts a:hover b{color:var(--accent)}html.mo .facts a:hover::after{transform:translate(3px,-3px)}
 section.s{padding:88px 0;border-bottom:1px solid var(--line)}
 .sh{display:flex;align-items:baseline;gap:14px;margin-bottom:36px}
 .sh i{font-style:normal;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.1em}
@@ -201,8 +201,8 @@ footer .theme{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 30%
  .hero .grid,.two{grid-template-columns:1fr;gap:36px}
  .portrait{max-width:240px;justify-self:start;margin:28px 0 0 8px}
  .facts{grid-template-columns:1fr 1fr}
- .facts div:nth-child(2){border-right:0}
- .facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .facts a:nth-child(2){border-right:0}
+ .facts a:nth-child(-n+2){border-bottom:1px solid var(--line)}
  .cards,.cgrid{grid-template-columns:1fr}
  .svc{grid-template-columns:1fr 1fr}
  .grid-p{grid-template-columns:1fr 1fr;gap:14px}.pbody{padding:14px}.pbody h3{font-size:17px}.pbody p{display:none}
@@ -262,7 +262,7 @@ html.mo .pcard:hover{transform:translateY(-6px);border-color:#f0a37f}
   </div>
   <div class="portrait"><img src="/img/adam-yeo-bw.jpg" alt="Portrait of Dr Adam Yeo" width="800" height="800"></div>
 </div>
-<div class="wrap"><div class="facts"><div><b><span class="nt" translate="no">Matemasie</span></b><span>police sur Google Fonts</span></div><div><b><span class="nt" translate="no">Bété</span></b><span>écriture proposée à Unicode</span></div><div><b>Cambridge</b><span>chercheur invité VIEWS, 2026</span></div><div><b>Stanford</b><span>conseil consultatif SILICON</span></div></div></div>
+<div class="wrap"><div class="facts"><a href="https://fonts.google.com/specimen/Matemasie" target="_blank" rel="noopener"><b><span class="nt" translate="no">Matemasie</span></b><span>police sur Google Fonts</span></a><a href="https://www.unicode.org/L2/L2023/23279-bete-report.pdf" target="_blank" rel="noopener"><b><span class="nt" translate="no">Bété</span></b><span>écriture proposée à Unicode</span></a><a href="https://viewsproject.wordpress.com/visiting-fellows" target="_blank" rel="noopener"><b>Cambridge</b><span>chercheur invité VIEWS, 2026</span></a><a href="https://silicon.stanford.edu/advisory-board/" target="_blank" rel="noopener"><b>Stanford</b><span>conseil consultatif SILICON</span></a></div></div>
 </section>
 
 <div class="marquee" aria-hidden="true" translate="no"><div class="row"><div class="glyphs"></div><div class="glyphs"></div><div class="glyphs"></div><div class="glyphs"></div></div><div class="row rev"><div class="words">Création typographique<i>✦</i>Écritures africaines<i>✦</i>Bété<i>✦</i>Matemasie<i>✦</i>Bruly<i>✦</i>Recherche<i>✦</i>Enseignement<i>✦</i>Art &amp; design<i>✦</i></div><div class="words">Création typographique<i>✦</i>Écritures africaines<i>✦</i>Bété<i>✦</i>Matemasie<i>✦</i>Bruly<i>✦</i>Recherche<i>✦</i>Enseignement<i>✦</i>Art &amp; design<i>✦</i></div><div class="words">Création typographique<i>✦</i>Écritures africaines<i>✦</i>Bété<i>✦</i>Matemasie<i>✦</i>Bruly<i>✦</i>Recherche<i>✦</i>Enseignement<i>✦</i>Art &amp; design<i>✦</i></div><div class="words">Création typographique<i>✦</i>Écritures africaines<i>✦</i>Bété<i>✦</i>Matemasie<i>✦</i>Bruly<i>✦</i>Recherche<i>✦</i>Enseignement<i>✦</i>Art &amp; design<i>✦</i></div></div></div>
